@@ -1,0 +1,317 @@
+{
+  "scope": "17 RO-1118 purchase orders, original proposal versions and Nov 18 size allocation. Net balance assumes the stated credit fully offsets settlement and excludes unitemized labor.",
+  "v2Qty": 122052.0,
+  "totals": [
+    {
+      "Property": "costDelta",
+      "Sum": 26255120.0
+    },
+    {
+      "Property": "advance",
+      "Sum": 1112108310.0
+    },
+    {
+      "Property": "paid",
+      "Sum": 2326107074.0
+    },
+    {
+      "Property": "credit",
+      "Sum": 1213998764.0
+    },
+    {
+      "Property": "remaining",
+      "Sum": 1380920626.0
+    }
+  ],
+  "detail": [
+    {
+      "style": "ST26FKN001",
+      "qty": 2852,
+      "approvedCost": 30300,
+      "dec3Cost": 30300,
+      "costDelta": 0,
+      "advance": 25924680,
+      "paid": 54224558,
+      "credit": 28299878,
+      "remaining": 32191042,
+      "due": "2027-01-07",
+      "vendorOnPayment": "닝보 성화편직(宁波盛华针织)",
+      "vendorOnCost": "닝보 성화"
+    },
+    {
+      "style": "ST26FKN003",
+      "qty": 10788,
+      "approvedCost": 33200,
+      "dec3Cost": 33200,
+      "costDelta": 0,
+      "advance": 107448480,
+      "paid": 224741302,
+      "credit": 117292822,
+      "remaining": 133420298,
+      "due": "2027-01-09",
+      "vendorOnPayment": "닝보 성화편직(宁波盛华针织)",
+      "vendorOnCost": "닝보 성화"
+    },
+    {
+      "style": "ST26FKN007",
+      "qty": 6411,
+      "approvedCost": 22800,
+      "dec3Cost": 22800,
+      "costDelta": 0,
+      "advance": 43851240,
+      "paid": 91720095,
+      "credit": 47868855,
+      "remaining": 54450705,
+      "due": "2027-01-22",
+      "vendorOnPayment": "닝보 성화편직(宁波盛华针织)",
+      "vendorOnCost": "닝보 성화"
+    },
+    {
+      "style": "ST26FKN008",
+      "qty": 9826,
+      "approvedCost": 22800,
+      "dec3Cost": 22800,
+      "costDelta": 0,
+      "advance": 67209840,
+      "paid": 140577390,
+      "credit": 73367550,
+      "remaining": 83455410,
+      "due": "2027-01-13",
+      "vendorOnPayment": "닝보 성화편직(宁波盛华针织)",
+      "vendorOnCost": "닝보 성화"
+    },
+    {
+      "style": "ST26FKN013",
+      "qty": 20605,
+      "approvedCost": 14700,
+      "dec3Cost": 14700,
+      "costDelta": 0,
+      "advance": 90868050,
+      "paid": 190061356,
+      "credit": 99193306,
+      "remaining": 112832144,
+      "due": "2027-01-10",
+      "vendorOnPayment": "닝보 성화편직(宁波盛华针织)",
+      "vendorOnCost": "닝보 성화"
+    },
+    {
+      "style": "ST26FOT004",
+      "qty": 5352,
+      "approvedCost": 46400,
+      "dec3Cost": 46400,
+      "costDelta": 0,
+      "advance": 74499840,
+      "paid": 155825294,
+      "credit": 81325454,
+      "remaining": 92507506,
+      "due": "2027-01-22",
+      "vendorOnPayment": "칭다오 운석복장(青岛云石服装)",
+      "vendorOnCost": "云石"
+    },
+    {
+      "style": "ST26FOT006",
+      "qty": 4706,
+      "approvedCost": 43900,
+      "dec3Cost": 43900,
+      "costDelta": 0,
+      "advance": 61978020,
+      "paid": 129634415,
+      "credit": 67656395,
+      "remaining": 76958985,
+      "due": "2027-01-20",
+      "vendorOnPayment": "칭다오 운석복장(青岛云石服装)",
+      "vendorOnCost": "云石"
+    },
+    {
+      "style": "ST26FOT009",
+      "qty": 1846,
+      "approvedCost": 89300,
+      "dec3Cost": 89300,
+      "costDelta": 0,
+      "advance": 49454340,
+      "paid": 103439646,
+      "credit": 53985306,
+      "remaining": 61408154,
+      "due": "2027-01-20",
+      "vendorOnPayment": "쑤저우 금운복장(苏州锦云服装)",
+      "vendorOnCost": "锦云"
+    },
+    {
+      "style": "ST26FOT012",
+      "qty": 2640,
+      "approvedCost": 115600,
+      "dec3Cost": 115600,
+      "costDelta": 0,
+      "advance": 91555200,
+      "paid": 191498612,
+      "credit": 99943412,
+      "remaining": 113685388,
+      "due": "2027-01-17",
+      "vendorOnPayment": "쑤저우 금운복장(苏州锦云服装)",
+      "vendorOnCost": "锦云"
+    },
+    {
+      "style": "ST26FOT015",
+      "qty": 11399,
+      "approvedCost": 55600,
+      "dec3Cost": 55600,
+      "costDelta": 0,
+      "advance": 190135320,
+      "paid": 397690683,
+      "credit": 207555363,
+      "remaining": 236093717,
+      "due": "2027-01-22",
+      "vendorOnPayment": "칭다오 운석복장(青岛云石服装)",
+      "vendorOnCost": "云石"
+    },
+    {
+      "style": "ST26FOT016",
+      "qty": 2635,
+      "approvedCost": 95600,
+      "dec3Cost": 95600,
+      "costDelta": 0,
+      "advance": 75571800,
+      "paid": 158067427,
+      "credit": 82495627,
+      "remaining": 93838573,
+      "due": "2027-01-19",
+      "vendorOnPayment": "쑤저우 금운복장(苏州锦云服装)",
+      "vendorOnCost": "금운"
+    },
+    {
+      "style": "ST26FPT004",
+      "qty": 4230,
+      "approvedCost": 26100,
+      "dec3Cost": 26100,
+      "costDelta": 0,
+      "advance": 33120900,
+      "paid": 69276310,
+      "credit": 36155410,
+      "remaining": 41126690,
+      "due": "2027-01-15",
+      "vendorOnPayment": "칭다오 운석복장(青岛云石服装)",
+      "vendorOnCost": "云石"
+    },
+    {
+      "style": "ST26FPT006",
+      "qty": 4731,
+      "approvedCost": 28000,
+      "dec3Cost": 28000,
+      "costDelta": 0,
+      "advance": 39740400,
+      "paid": 83121783,
+      "credit": 43381383,
+      "remaining": 49346217,
+      "due": "2027-01-22",
+      "vendorOnPayment": "칭다오 운석복장(青岛云石服装)",
+      "vendorOnCost": "칭다오"
+    },
+    {
+      "style": "ST26FPT008",
+      "qty": 8154,
+      "approvedCost": 22100,
+      "dec3Cost": 24070,
+      "costDelta": 16063380,
+      "advance": 54061020,
+      "paid": 113075067,
+      "credit": 59014047,
+      "remaining": 67128333,
+      "due": "2026-12-22",
+      "vendorOnPayment": "솔빛봉제",
+      "vendorOnCost": "로웰봉제"
+    },
+    {
+      "style": "ST26FSW001",
+      "qty": 4310,
+      "approvedCost": 25300,
+      "dec3Cost": 25980,
+      "costDelta": 2930800,
+      "advance": 32712900,
+      "paid": 68422930,
+      "credit": 35710030,
+      "remaining": 40620070,
+      "due": "2026-12-20",
+      "vendorOnPayment": "로웰봉제",
+      "vendorOnCost": "(주)로웰"
+    },
+    {
+      "style": "ST26FSW006",
+      "qty": 7190,
+      "approvedCost": 14700,
+      "dec3Cost": 15070,
+      "costDelta": 2660300,
+      "advance": 31707900,
+      "paid": 66320852,
+      "credit": 34612952,
+      "remaining": 39372148,
+      "due": "2026-12-21",
+      "vendorOnPayment": "로웰봉제",
+      "vendorOnCost": "(주)로웰"
+    },
+    {
+      "style": "ST26FSW007",
+      "qty": 14377,
+      "approvedCost": 9800,
+      "dec3Cost": 10120,
+      "costDelta": 4600640,
+      "advance": 42268380,
+      "paid": 88409354,
+      "credit": 46140974,
+      "remaining": 52485246,
+      "due": "2026-12-26",
+      "vendorOnPayment": "로웰봉제",
+      "vendorOnCost": "로웰봉제"
+    }
+  ],
+  "v1Qty": 131700.0,
+  "v2Amount": 3707027700.0,
+  "netByMonth": [
+    {
+      "month": "2026-12",
+      "count": 4,
+      "sum": 199605797.0
+    },
+    {
+      "month": "2027-01",
+      "count": 13,
+      "sum": 1181314829.0
+    }
+  ],
+  "sourceHashes": [
+    {
+      "Path": "D:\\project\\fdethon\\.omo\\teams\\team-771de4f7\\artifacts\\finance-sources\\cost.csv",
+      "Hash": "F23FACA5AA710F30C54D5EACB8FE94282259DAB607551F4059B4F068B36769C1"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\.omo\\teams\\team-771de4f7\\artifacts\\finance-sources\\MD-2610-03-v1.md",
+      "Hash": "0A7A151AFB03BB1E48027F9EDA22CFC4E9FE0D525BD213ABD4BA2AD6D75F4B1D"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\.omo\\teams\\team-771de4f7\\artifacts\\finance-sources\\MD-2611-07-v1.md",
+      "Hash": "8B82BEE21C765963E5D8A42DB4F78E7B7D691638197F02DB1E548D19C4B49880"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\.omo\\teams\\team-771de4f7\\artifacts\\finance-sources\\MD-2611-07-v2.md",
+      "Hash": "7A6A8E0B814FB4CE55B932F4DF279E4F559E33B66BC4C2977F57FA3496069313"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\.omo\\teams\\team-771de4f7\\artifacts\\finance-sources\\reorder-calculation.csv",
+      "Hash": "3152F71C6AE417586863728DA499A57E1237F9A2721B48B5D79E8B7E16B1B78B"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\.omo\\teams\\team-771de4f7\\artifacts\\finance-sources\\sizes.csv",
+      "Hash": "15D3F43921AB5D4E99A78ABE44ECCCFFC6E3ADC073136AA443306EBB5C574BA3"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\받은 부서 자료_김경일이은빈\\거래처 지급 일정\\거래처_지급일정_26FW_2026-08~2027-01.csv",
+      "Hash": "4176ED1D8CF0DA8D36677E6E45CCDC98969B47405A886057E0E9694E1B30C5A9"
+    },
+    {
+      "Path": "D:\\project\\fdethon\\받은 부서 자료_김경일이은빈\\부서 지출 품의\\부서_지출품의_대장_2026-08~2026-12.csv",
+      "Hash": "C733D9EFB325F838EA44469A94D1D3B34B6F78F6302E42A06119CB4AB0154DC1"
+    }
+  ],
+  "invocation": "pwsh -NoProfile -File .omo/teams/team-771de4f7/artifacts/finance-check.ps1",
+  "v1Amount": 3909360000.0,
+  "approvedRowsMatchedToAmountAndAllocation": 17
+}

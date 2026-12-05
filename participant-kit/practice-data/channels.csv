@@ -1,0 +1,5 @@
+channel_id,name,commission_rate,settlement
+musinsa,무신사,0.27,익월 10일
+29cm,29CM,0.29,익월 10일
+own,자사몰,0.035,판매 후 3일
+smartstore,스마트스토어,0.055,판매 후 7일

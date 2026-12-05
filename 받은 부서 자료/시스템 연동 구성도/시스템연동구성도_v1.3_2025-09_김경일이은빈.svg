@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs><rect width="1400" height="900" fill="#fafafa"/>
+<text x="30" y="40" font-size="22" font-weight="bold">STRATA 시스템 연동 구성도 v1.3</text>
+<text x="30" y="64" font-size="13" fill="#555">작성 IT·데이터팀 · 기준일 2025-09-15 · 사내 한정</text>
+<rect x="560" y="360" width="260" height="90" rx="6" fill="#e8f0fe" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="690.0" y="399.0" text-anchor="middle" font-size="15" font-weight="bold">ERP (판매·재고·매입·회계)</text>
+<text x="690.0" y="419.0" text-anchor="middle" font-size="12" fill="#555">2019 도입 · 정본</text>
+<rect x="560" y="170" width="260" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="690.0" y="199.0" text-anchor="middle" font-size="15" font-weight="bold">주문수집(사방넷)</text>
+<text x="690.0" y="219.0" text-anchor="middle" font-size="12" fill="#555">채널 주문 → ERP 매시 정각</text>
+<line x1="690" y1="240" x2="690" y2="360" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<text x="694.0" y="296.0" font-size="11" fill="#333">매시 API</text>
+<rect x="330" y="90" width="135" height="46" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="397.5" y="118.0" text-anchor="middle" font-size="15" font-weight="bold">무신사</text>
+<line x1="397" y1="136" x2="640" y2="170" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<rect x="480" y="90" width="135" height="46" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="547.5" y="118.0" text-anchor="middle" font-size="15" font-weight="bold">29CM</text>
+<line x1="547" y1="136" x2="660" y2="170" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="90" width="135" height="46" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="697.5" y="118.0" text-anchor="middle" font-size="15" font-weight="bold">스마트스토어</text>
+<line x1="697" y1="136" x2="680" y2="170" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<rect x="780" y="90" width="135" height="46" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="847.5" y="118.0" text-anchor="middle" font-size="15" font-weight="bold">자사몰(카페24)</text>
+<line x1="847" y1="136" x2="700" y2="170" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<rect x="930" y="90" width="135" height="46" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="997.5" y="118.0" text-anchor="middle" font-size="15" font-weight="bold">직영 플래그십 3곳</text>
+<line x1="997" y1="136" x2="820" y2="380" stroke="#888" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="1100" y="126" font-size="11" fill="#555">직영 POS → ERP 일마감 수기 업로드</text>
+<rect x="330" y="600" width="240" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="450.0" y="629.0" text-anchor="middle" font-size="15" font-weight="bold">이천 메인센터</text>
+<text x="450.0" y="649.0" text-anchor="middle" font-size="12" fill="#555">모아랙 WMS</text>
+<line x1="690" y1="450" x2="450" y2="600" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<text x="514.0" y="558.5" font-size="11" fill="#333">일 1회 02:00 CSV 배치(FTP)</text>
+<rect x="600" y="600" width="240" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="720.0" y="629.0" text-anchor="middle" font-size="15" font-weight="bold">성수 매장 보충 창고</text>
+<text x="720.0" y="649.0" text-anchor="middle" font-size="12" fill="#555">창고장부 라이트</text>
+<line x1="720" y1="600" x2="720" y2="450" stroke="#888" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="724.0" y="543.5" font-size="11" fill="#333">주 1회 엑셀 업로드(수기)</text>
+<rect x="870" y="600" width="240" height="70" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="990.0" y="629.0" text-anchor="middle" font-size="15" font-weight="bold">반품 전용 센터</text>
+<text x="990.0" y="649.0" text-anchor="middle" font-size="12" fill="#555">리턴트랙 WMS</text>
+<line x1="990" y1="600" x2="760" y2="450" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#a)"/>
+<text x="879.0" y="521.0" font-size="11" fill="#333">연동 없음 · 재입고는 이천 경유</text>
+<text x="869.0" y="531.0" font-size="18" fill="#c62828" font-weight="bold">✕</text>
+<rect x="60" y="300" width="170" height="48" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="145.0" y="318.0" text-anchor="middle" font-size="15" font-weight="bold">메타</text>
+<text x="145.0" y="338.0" text-anchor="middle" font-size="12" fill="#555">MED-META</text>
+<line x1="230" y1="324" x2="560" y2="405" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#a)"/>
+<text x="399.0" y="360.5" font-size="11" fill="#333">대행사 엑셀 메일(주 1회)</text>
+<text x="389.0" y="370.5" font-size="18" fill="#c62828" font-weight="bold">✕</text>
+<rect x="60" y="362" width="170" height="48" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="145.0" y="380.0" text-anchor="middle" font-size="15" font-weight="bold">네이버SA</text>
+<text x="145.0" y="400.0" text-anchor="middle" font-size="12" fill="#555">MED-NSA</text>
+<line x1="230" y1="386" x2="560" y2="405" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#a)"/>
+<text x="389.0" y="401.5" font-size="18" fill="#c62828" font-weight="bold">✕</text>
+<rect x="60" y="424" width="170" height="48" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="145.0" y="442.0" text-anchor="middle" font-size="15" font-weight="bold">네이버GFA</text>
+<text x="145.0" y="462.0" text-anchor="middle" font-size="12" fill="#555">MED-GFA</text>
+<line x1="230" y1="448" x2="560" y2="405" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#a)"/>
+<text x="389.0" y="432.5" font-size="18" fill="#c62828" font-weight="bold">✕</text>
+<rect x="60" y="486" width="170" height="48" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="145.0" y="504.0" text-anchor="middle" font-size="15" font-weight="bold">무신사 광고</text>
+<text x="145.0" y="524.0" text-anchor="middle" font-size="12" fill="#555">MED-MSS</text>
+<line x1="230" y1="510" x2="560" y2="405" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#a)"/>
+<text x="389.0" y="463.5" font-size="18" fill="#c62828" font-weight="bold">✕</text>
+<rect x="60" y="548" width="170" height="48" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="145.0" y="566.0" text-anchor="middle" font-size="15" font-weight="bold">카카오모먼트</text>
+<text x="145.0" y="586.0" text-anchor="middle" font-size="12" fill="#555">MED-KKO</text>
+<line x1="230" y1="572" x2="560" y2="405" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4" marker-end="url(#a)"/>
+<text x="389.0" y="494.5" font-size="18" fill="#c62828" font-weight="bold">✕</text>
+<rect x="1060" y="300" width="220" height="64" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="1170.0" y="326.0" text-anchor="middle" font-size="15" font-weight="bold">인터넷뱅킹</text>
+<text x="1170.0" y="346.0" text-anchor="middle" font-size="12" fill="#555">거래내역 엑셀 → 회계모듈</text>
+<line x1="1060" y1="332" x2="820" y2="390" stroke="#888" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="944.0" y="357.0" font-size="11" fill="#333">일 1회 수기 업로드</text>
+<rect x="1060" y="450" width="220" height="74" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="1170.0" y="481.0" text-anchor="middle" font-size="15" font-weight="bold">리오더 추천 대시보드</text>
+<text x="1170.0" y="501.0" text-anchor="middle" font-size="12" fill="#555">2025-09 오픈 · IT 제작</text>
+<line x1="820" y1="420" x2="1060" y2="480" stroke="#1f5fbf" stroke-width="2" marker-end="url(#a)"/>
+<text x="944.0" y="446.0" font-size="11" fill="#333">매주 월 07:00 ERP 조회</text>
+<rect x="30" y="740" width="560" height="130" fill="#fff" stroke="#bbb"/>
+<text x="45" y="764" font-size="13" font-weight="bold">범례</text>
+<line x1="45" y1="788" x2="105" y2="788" stroke="#1f5fbf" stroke-width="2"/><text x="115" y="792" font-size="12">자동 연동(API·배치)</text>
+<line x1="45" y1="814" x2="105" y2="814" stroke="#888" stroke-width="2" stroke-dasharray="7 5"/><text x="115" y="818" font-size="12">수기 업로드(엑셀)</text>
+<line x1="45" y1="840" x2="105" y2="840" stroke="#c62828" stroke-width="2" stroke-dasharray="3 4"/><text x="115" y="844" font-size="12">연동 없음(끊김)</text>
+<text x="330" y="792" font-size="12">ERP 재고 = 이천 WMS 배치 + 수기 반영분</text>
+<text x="330" y="818" font-size="12">ERP 창고 구분 없음(단일 로케이션)</text>
+<rect x="820" y="740" width="550" height="130" fill="#fff" stroke="#bbb"/>
+<text x="835" y="764" font-size="13" font-weight="bold">변경 이력</text>
+<text x="835" y="790" font-size="12">v1.0 2019-03 ERP 도입 · 이천 3PL 배치 연동</text>
+<text x="835" y="812" font-size="12">v1.1 2022-05 사방넷 주문수집 연동</text>
+<text x="835" y="834" font-size="12">v1.2 2024-08 자사몰(카페24) 추가 · 반품센터 분리</text>
+<text x="835" y="856" font-size="12">v1.3 2025-09 리오더 추천 대시보드 추가</text></svg>
